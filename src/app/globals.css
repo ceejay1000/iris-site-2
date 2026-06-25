@@ -1,26 +1,128 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-montserrat);
+  
+  /* Brand Specific Colors */
+  --color-tactical-midnight: var(--tactical-midnight);
+  --color-tactical-navy: var(--tactical-navy);
+  --color-security-blue: var(--security-blue);
+  --color-electric-blue: var(--electric-blue);
+  --color-steel-blue: var(--steel-blue);
+  --color-security-gold: var(--security-gold);
+  --color-premium-gold: var(--premium-gold);
+  --color-tactical-black: var(--tactical-black);
+  --color-gunmetal: var(--gunmetal);
+  --color-metallic-silver: var(--metallic-silver);
+  
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  
+  /* Glow Effects & Shadows */
+  --shadow-blue-glow: 0 0 30px rgba(45, 140, 255, 0.15);
+  --shadow-premium-glow: 0 0 40px rgba(229, 169, 27, 0.15);
+  --shadow-card-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  --shadow-subtle-glow: 0 0 30px rgba(45, 140, 255, 0.08);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  /* Design Tokens as CSS Variables */
+  --tactical-midnight: #07152D;
+  --tactical-navy: #0A1F44;
+  --security-blue: #0E4FE8;
+  --electric-blue: #2D8CFF;
+  --steel-blue: #4F6FA8;
+  --security-gold: #E5A91B;
+  --premium-gold: #F5C542;
+  --tactical-black: #030712;
+  --gunmetal: #111827;
+  --metallic-silver: #D7DCE5;
+
+  /* Shadcn variables mapped to Brand Identity (Dark theme by default) */
+  --background: var(--tactical-midnight);
+  --foreground: #FFFFFF;
+  
+  --card: var(--tactical-navy);
+  --card-foreground: #FFFFFF;
+  
+  --popover: var(--tactical-navy);
+  --popover-foreground: #FFFFFF;
+  
+  --primary: var(--security-blue);
+  --primary-foreground: #FFFFFF;
+  
+  --secondary: var(--steel-blue);
+  --secondary-foreground: #FFFFFF;
+  
+  --muted: var(--gunmetal);
+  --muted-foreground: var(--metallic-silver);
+  
+  --accent: var(--electric-blue);
+  --accent-foreground: #FFFFFF;
+  
+  --destructive: #DC2626;
+  --destructive-foreground: #FFFFFF;
+  
+  --border: rgba(45, 140, 255, 0.15);
+  --input: rgba(45, 140, 255, 0.2);
+  --ring: var(--electric-blue);
+  
+  --radius: 12px;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 18px;
+    line-height: 1.8;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-extrabold text-white;
+  }
+  html {
+    scroll-behavior: smooth;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Custom premium utility styles */
+.text-gradient-blue {
+  background: linear-gradient(135deg, #FFFFFF 30%, #2D8CFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #FFFFFF 30%, #F5C542 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }

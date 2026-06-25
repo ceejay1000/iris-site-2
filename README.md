@@ -1,36 +1,208 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IRIS 337 SECURITY SERVICES LTD
 
-## Getting Started
+## Website Project Documentation
 
-First, run the development server:
+---
+
+## Overview
+
+This repository contains the planning, branding, content, design, and technical specifications required to build the official website for IRIS 337 Security Services Ltd.
+
+The goal of this project is to create a premium, modern, security-focused corporate website that establishes trust, showcases services, highlights personnel, and generates qualified business inquiries.
+
+The website should communicate professionalism, vigilance, reliability, and authority while maintaining a modern user experience.
+
+---
+
+## Company Slogan
+
+**Guarding Africa with Excellence**
+
+---
+
+## Brand Positioning
+
+IRIS 337 Security Services Ltd is committed to becoming Africa’s most trusted security partner by providing dependable, professional, and innovative security solutions that inspire confidence and peace of mind.
+
+---
+
+## Project Goals
+
+### Primary Goals
+
+* Establish credibility
+* Showcase services
+* Generate leads
+* Build trust
+* Present company personnel professionally
+
+### Secondary Goals
+
+* Improve search visibility
+* Support future growth
+* Provide a foundation for future digital services
+
+---
+
+## Website Pages
+
+### Public Pages
+
+* Home
+* About Us
+* Services
+* Our Team
+* Gallery
+* Contact
+
+### Legal Pages
+
+* Privacy Policy
+* Terms of Use
+
+---
+
+## Design Direction
+
+The website should feel:
+
+* Professional
+* Corporate
+* Premium
+* Tactical
+* Security-focused
+
+The website should NOT feel:
+
+* Generic
+* Startup-like
+* Overly flashy
+* AI-generated
+
+---
+
+## Available Company Assets
+
+### Available
+
+* Company logo
+* Leadership photos
+* Security personnel photos
+* Team photographs
+* Marketing materials
+
+### Not Yet Available
+
+* Fleet photography
+* Operations center photography
+* Large office photography
+
+The implementation should gracefully accommodate future assets when they become available.
+
+---
+
+## Technology Stack
+
+### Frontend
+
+* Next.js 15+
+* TypeScript
+* Tailwind CSS
+* ShadCN UI
+* Framer Motion
+
+### Forms
+
+* React Hook Form
+* Zod
+
+### Deployment
+
+* Vercel
+
+### Local Development
+
+Install dependencies and run the development server:
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Before deployment, run:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run lint
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Important Notes
 
-To learn more about Next.js, take a look at the following resources:
+This project is expected to evolve.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Future additions may include:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Careers
+* Blog
+* News
+* Client Portal
+* Service Request System
+* Mobile Applications
 
-## Deploy on Vercel
+The implementation must remain flexible and maintainable.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Avoid hardcoded assumptions wherever possible.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Favor reusable components and scalable architecture.
+
+---
+
+## Documentation Structure
+
+Refer to the `/docs` folder for complete project requirements and implementation guidance.
+
+Important files include:
+
+* 01_PROJECT_OVERVIEW.md
+* 02_BRAND_GUIDELINES.md
+* 03_BRAND_TOKENS.md
+* 04_DESIGN_PRINCIPLES.md
+* 05_CONTENT_STRATEGY.md
+* 06_COPYWRITING.md
+* 07_SITE_ARCHITECTURE.md
+* 08_HOMEPAGE_WIREFRAME.md
+* 09_COMPONENT_LIBRARY.md
+* 10_UI_UX_REQUIREMENTS.md
+* 11_IMAGE_ASSETS.md
+* 12_SEO_STRATEGY.md
+* 13_TECHNICAL_SPECIFICATION.md
+* 14_FUTURE_EXPANSION.md
+* 15_CODEX_MEMORY.md
+* 16_IMAGE_GENERATION_BRIEF.md
+
+These documents should be treated as the primary source of truth during implementation.
+
+---
+
+## Success Criteria
+
+The final website should:
+
+* Look like a premium security company website
+* Inspire confidence immediately
+* Be fully responsive
+* Achieve Lighthouse scores above 95
+* Be easy to modify and extend
+* Support future business growth
+
+---
+
+## Final Principle
+
+Every design and implementation decision should answer the following question:
+
+"Would a bank, hospital, school, multinational company, NGO, or government institution trust this company based solely on this website?"
+
+If the answer is not clearly yes, improve the implementation.
