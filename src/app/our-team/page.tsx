@@ -1,6 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
-import { Shield, CheckCircle, Heart, Star, Award, Award as Badge } from "lucide-react";
+import { Shield, CheckCircle, Star, Award as Badge } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 

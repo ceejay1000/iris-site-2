@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, Shield, Phone } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const NAV_LINKS = [
@@ -97,11 +97,9 @@ export default function Navbar() {
               <span>0595325864</span>
             </a>
             <Button
-              asChild
+              render={<Link href="/contact">Request Consultation</Link>}
               className="bg-security-blue text-white hover:bg-electric-blue font-semibold tracking-wide transition-all shadow-blue-glow hover:shadow-lg border border-transparent"
-            >
-              <Link href="/contact">Request Consultation</Link>
-            </Button>
+            />
           </div>
 
           {/* Mobile Menu Trigger */}
@@ -158,13 +156,13 @@ export default function Navbar() {
               </a>
             </div>
             <Button
-              asChild
+              render={
+                <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
+                  Request Consultation
+                </Link>
+              }
               className="w-full bg-security-blue text-white hover:bg-electric-blue font-bold text-base py-6 shadow-blue-glow"
-            >
-              <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>
-                Request Consultation
-              </Link>
-            </Button>
+            />
           </div>
         </div>
       )}

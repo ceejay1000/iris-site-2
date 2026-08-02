@@ -1,4 +1,4 @@
-import { Phone, Mail, MapPin, MessageSquare, Clock, Shield } from "lucide-react";
+import { Phone, Mail, MapPin, MessageSquare, Shield } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ConsultationForm from "@/components/forms/ConsultationForm";

@@ -18,7 +18,6 @@ import {
   Zap,
   Building,
   UserCheck,
-  Search,
   BookOpen,
   Briefcase,
   Heart,
@@ -173,7 +172,7 @@ export default function Home() {
                 </h2>
                 
                 <p className="text-metallic-silver/80 text-base leading-relaxed">
-                  IRIS 337 Security Services Ltd is committed to becoming Africa's most trusted security partner by providing dependable, professional, and innovative security solutions that inspire confidence and peace of mind. We approach safety not merely as a presence, but as a proactive, intelligence-driven operation.
+                  IRIS 337 Security Services Ltd is committed to becoming Africa&apos;s most trusted security partner by providing dependable, professional, and innovative security solutions that inspire confidence and peace of mind. We approach safety not merely as a presence, but as a proactive, intelligence-driven operation.
                 </p>
                 
                 <div className="space-y-4 pt-2">
@@ -183,7 +182,7 @@ export default function Home() {
                       Our Vision
                     </h3>
                     <p className="text-metallic-silver/70 text-sm leading-relaxed">
-                      To become Africa’s most trusted and respected security services company, delivering world-class protection solutions through professionalism, innovation, integrity, and excellence.
+                      To become Africa&apos;s most trusted and respected security services company, delivering world-class protection solutions through professionalism, innovation, integrity, and excellence.
                     </p>
                   </div>
                   
@@ -514,7 +513,7 @@ export default function Home() {
               Our Solemn Mandate
             </h3>
             <h2 className="text-2xl sm:text-4xl font-heading font-extrabold uppercase text-white leading-relaxed max-w-4xl mx-auto">
-              "We provide reliable, proactive, and technology-driven security services that protect lives, properties, businesses, and communities across Africa."
+              &ldquo;We provide reliable, proactive, and technology-driven security services that protect lives, properties, businesses, and communities across Africa.&rdquo;
             </h2>
             <div className="w-12 h-1 bg-security-gold mx-auto rounded-full" />
           </div>
@@ -685,7 +684,7 @@ export default function Home() {
                   className="bg-tactical-navy border border-white/5 rounded-xl p-8 space-y-6 flex flex-col justify-between"
                 >
                   <p className="text-metallic-silver/80 text-sm italic leading-relaxed">
-                    "{test.quote}"
+                    &ldquo;{test.quote}&rdquo;
                   </p>
                   <div className="space-y-1 pt-4 border-t border-white/5">
                     <div className="font-heading font-bold text-white text-sm uppercase tracking-wide">

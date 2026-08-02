@@ -1,6 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
-import { Shield, Target, Compass, Award, UserCheck, Star } from "lucide-react";
+import { Shield, Target, Compass } from "lucide-react";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 
@@ -110,7 +109,7 @@ export default function About() {
                     Vigilance Is Our Guarantee
                   </h2>
                   <blockquote className="text-metallic-silver/90 italic text-base leading-relaxed">
-                    "At Iris 337, we recognize that our clients are placing their most valuable assets—their people and their livelihoods—in our hands. This is a trust we hold with absolute solemnity. Our operations team coordinates around the clock to maintain complete readiness. When you partner with us, you are not just hiring security guards; you are deploying an elite security command structure dedicated to your protection."
+                    &ldquo;At Iris 337, we recognize that our clients are placing their most valuable assets—their people and their livelihoods—in our hands. This is a trust we hold with absolute solemnity. Our operations team coordinates around the clock to maintain complete readiness. When you partner with us, you are not just hiring security guards; you are deploying an elite security command structure dedicated to your protection.&rdquo;
                   </blockquote>
                   <div className="pt-2">
                     <div className="font-heading font-bold text-white uppercase text-base">

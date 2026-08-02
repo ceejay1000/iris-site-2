@@ -39,7 +39,7 @@ export default function ConsultationForm() {
     },
   });
 
-  const onSubmit = async (data: FormValues) => {
+  const onSubmit = async () => {
     setIsSubmitting(true);
     // Simulate API request
     await new Promise((resolve) => setTimeout(resolve, 1500));
